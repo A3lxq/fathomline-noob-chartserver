@@ -1,0 +1,9 @@
+# chart-server-maintenance.cfg -- last known-good backup before migration
+# FLAG4_PLACEHOLDER
+[service]
+account = svc_charts
+# TODO: rotate before go-live. Nobody ever did.
+password = Fathom2024!
+notes = Also used for this account's own interactive login on the
+        chart server itself, and for FTP access to the restricted
+        engineering share -- against policy, same password everywhere.

@@ -1,0 +1,13 @@
+====================================================================
+FATHOMLINE SHIPPING -- Chart & Manual Distribution Server
+====================================================================
+Welcome. This anonymous FTP share carries nautical chart updates and
+vessel manuals for every ship in the fleet. Open to anyone on the
+engagement network -- no login needed for this directory.
+
+Recon flag: FLAG1_PLACEHOLDER
+
+If you're here for the security assessment: start by looking around.
+Not everything on this server is listed in the directory you landed
+in.
+====================================================================

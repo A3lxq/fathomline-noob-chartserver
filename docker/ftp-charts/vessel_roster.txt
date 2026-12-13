@@ -1,0 +1,15 @@
+FATHOMLINE SHIPPING -- Vessel & Maintenance Contact Roster
+============================================================
+Vessel              Contact (username)
+------------------------------------------------------------
+MV Kestrel Reach     j.okonkwo
+MV Saltbound          r.fennimore
+MV Gray Tideway       svc_charts
+MV Harrow's Pride      d.ibarra
+Shore Ops (shared)     svc_ops
+
+Directory flag: FLAG2_PLACEHOLDER
+
+Note from IT: old config backups from the chart-server migration live
+on the "archive" share. It's not shown when you list this server's
+root -- connect to it directly by name.
