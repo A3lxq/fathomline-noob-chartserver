@@ -100,6 +100,18 @@ chmod 600 /root/decommission_notes.txt
 echo "$(flag 10)" > /root/root.txt
 chmod 600 /root/root.txt
 
+# --- PASV port range + address: the orchestrator allocates a real host
+# port range per-instance and expects vsftpd to listen on those EXACT
+# port numbers inside the container too (container_port == host_port
+# for every pasv port, no NAT translation) -- override vsftpd.conf's
+# static defaults with whatever it actually gave us, falling back to
+# the static config's own range for a plain `docker run` with no env set.
+if [ -n "${PASV_MIN_PORT:-}" ]; then
+    sed -i "s/^pasv_min_port=.*/pasv_min_port=${PASV_MIN_PORT}/" /etc/vsftpd.conf
+fi
+if [ -n "${PASV_MAX_PORT:-}" ]; then
+    sed -i "s/^pasv_max_port=.*/pasv_max_port=${PASV_MAX_PORT}/" /etc/vsftpd.conf
+fi
 # --- Optional PASV address override for real deployment behind NAT -------
 if [ -n "${PASV_ADDRESS:-}" ]; then
     echo "pasv_address=${PASV_ADDRESS}" >> /etc/vsftpd.conf
